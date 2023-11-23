@@ -5,7 +5,7 @@
 * Construct a random solution and improve it with the VND method.
 * Update the best solution if the current solution is better.
 * Record and display the execution time, the best solution, and its corresponding route.
-This MetGrasp class provides a modular and extensible implementation of the GRASP algorithm, allowing for easy adaptation to different combinatorial optimization problems by adjusting the graph representation and problem-specific functions.
+This 'MetGrasp' class provides a modular and extensible implementation of the GRASP algorithm, allowing for easy adaptation to different combinatorial optimization problems by adjusting the graph representation and problem-specific functions.
 
 ## Format of the input file
 You must provide the program an input file when executing it.
