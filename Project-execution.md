@@ -1,10 +1,12 @@
-## Execution flow
-* Initialize solutions and timing variables.
-* Set the initial best value to infinity.
-* Execute the GRASP loop for the specified number of iterations.
-* Construct a random solution and improve it with the VND method.
-* Update the best solution if the current solution is better.
-* Record and display the execution time, the best solution, and its corresponding route.
+### Execution Flow:
+1. Initialize with the graph and the initial solution.
+2. Set the initial best neighbor as the current solution.
+3. Iterate through different neighborhoods:
+   - Explore swapping vertices and update the best neighbor if a better solution is found.
+   - Explore applying the 2-opt heuristic and update the best neighbor if a better solution is found.
+4. Return the best solution found during the exploration.
+
+The `MetVND` class provides a versatile implementation of the Variable Neighborhood Descent heuristic, allowing for easy integration with different graph optimization problems by adjusting the graph representation and specific local search operations.
 
 This `MetGrasp `class provides a modular and extensible implementation of the GRASP algorithm, allowing for easy adaptation to different combinatorial optimization problems by adjusting the graph representation and problem-specific functions.
 
