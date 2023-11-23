@@ -1,1 +1,0 @@
-Por favor No tocar el Readme, Sergio te lo agradece
