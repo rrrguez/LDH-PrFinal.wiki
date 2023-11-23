@@ -1,38 +1,42 @@
-**Description: MetGrasp - Metaheuristic Algorithm Implementation**
+**Description: MetVND - Variable Neighborhood Descent Heuristic**
 
-The `MetGrasp` class is an implementation of the GRASP (Greedy Randomized Adaptive Search Procedure) metaheuristic algorithm in Java. This algorithm is designed for solving combinatorial optimization problems, particularly focusing on the Traveling Salesman Problem (TSP) or similar routing problems.
+The `MetVND` class implements the Variable Neighborhood Descent (VND) heuristic for optimization problems on graphs. This heuristic is specifically designed to improve a given solution iteratively by exploring different neighborhoods. The class is tailored to work with graph optimization problems, such as the Traveling Salesman Problem (TSP).
 
 ### Key Components:
 
-1. **GRASP Parameters:**
-   - `graspMax`: Maximum number of iterations for the GRASP algorithm.
-   - `G`: Represents the graph on which the GRASP algorithm operates.
-   - `alfa`: Parameter controlling the randomness in constructing random solutions.
+1. **Graph Representation:**
+   - `grafo`: Represents the graph on which the optimization will be performed.
 
-2. **Logger:**
-   - Utilizes the Java `Logger` class for displaying messages during the algorithm's execution.
+2. **Solution Under Optimization:**
+   - `solConstruida`: The initially constructed solution that will be improved using the VND heuristic.
 
 3. **Constructor:**
-   - Initializes the GRASP algorithm with the given graph, maximum iterations (`graspMax`), and the alpha parameter for constructing random solutions.
+   - Initializes the class with the graph and the initial solution to be improved.
 
 4. **`run` Method:**
-   - The main method that executes the GRASP algorithm.
-   - Iterates `graspMax` times, constructing random solutions and improving them using the Variable Neighborhood Descent (VND) method.
-   - Tracks the best solution found.
+   - The main method that executes the Variable Neighborhood Descent (VND) process.
+   - Iteratively explores different neighborhoods, applying specific local search heuristics (swap and 2-opt).
+   - Returns the best neighbor found during the exploration.
 
-5. **`construirSolucaoAleatoria` Method:**
-   - Constructs a random solution for the graph.
-   - Takes a starting vertex (`id`) and an alpha parameter (`alfa`) to control randomness.
-   - Uses a list of candidate solutions, selecting them randomly based on weights.
+5. **`valorSol` Method:**
+   - Calculates the value of a given solution by summing the weights of connecting edges between consecutive vertices, considering the closing edge.
 
-6. **`inicializarCandidatos` Method:**
-   - Initializes candidate solutions with their respective costs from a given starting vertex.
-   - Utilizes a list of arrays to store costs and vertex identifiers.
-   - Sorts candidates based on cost using lambda expressions.
+6. **`explorarSwap` Method:**
+   - Explores the neighborhood by swapping positions between two vertices in the solution.
+   - Returns the best solution found through the swap operation.
 
-7. **`valorSolucao` Method:**
-   - Calculates the cost of a given solution by summing the weights of connecting edges between consecutive vertices.
-   - Considers the closing edge connecting the last and first vertices in the solution.
+7. **`explorarDoisOpt` Method:**
+   - Explores the neighborhood using the 2-opt heuristic.
+   - Returns the best solution found through the 2-opt operation.
 
-8. **`escreverArray` Method:**
-   - Prints a console representation of a solution (array of integers).
+8. **`swap` Method:**
+   - Swaps the positions of two vertices in the given solution.
+   - Returns the solution with the two vertices swapped.
+
+9. **`doisOpt` Method:**
+   - Applies the 2-opt heuristic to invert a segment of the given solution.
+   - Returns the solution with the specified segment inverted.
+
+10. **`inverterArray` Method:**
+    - Inverts the order of elements in a given array.
+
