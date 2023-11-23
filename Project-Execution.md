@@ -8,4 +8,4 @@ The program will read the input file and operate with its data.
 
 The following image illustrates an example of the execution of the program.
 
-![Screenshot of the output of the program](https://drive.google.com/file/d/1cN6Q_UydoC6oojtF4Rx8D8fIda0ORBOq/view?usp=sharing)
+![b1a6edb9-ccce-4fbe-86c8-a1c2e020c201](https://github.com/rrrguez/LDH-PrFinal/assets/72274516/60c6dbbc-7f90-4339-a0f1-0c9d4258b01f)
