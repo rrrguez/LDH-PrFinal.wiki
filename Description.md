@@ -36,13 +36,3 @@ The `MetGrasp` class is an implementation of the GRASP (Greedy Randomized Adapti
 
 8. **`escreverArray` Method:**
    - Prints a console representation of a solution (array of integers).
-
-### Execution Flow:
-1. Initialize solutions and timing variables.
-2. Set the initial best value to infinity.
-3. Execute the GRASP loop for the specified number of iterations.
-4. Construct a random solution and improve it with the VND method.
-5. Update the best solution if the current solution is better.
-6. Record and display the execution time, the best solution, and its corresponding route.
-
-This `MetGrasp` class provides a modular and extensible implementation of the GRASP algorithm, allowing for easy adaptation to different combinatorial optimization problems by adjusting the graph representation and problem-specific functions.
