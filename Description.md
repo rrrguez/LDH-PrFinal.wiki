@@ -2,7 +2,7 @@
 
 The `MetVND` class implements the Variable Neighborhood Descent (VND) heuristic for optimization problems on graphs. This heuristic is specifically designed to improve a given solution iteratively by exploring different neighborhoods. The class is tailored to work with graph optimization problems, such as the Traveling Salesman Problem (TSP).
 
-### Key Components:
+## Key Components
 
 1. **Graph Representation:**
    - `grafo`: Represents the graph on which the optimization will be performed.
