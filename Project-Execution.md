@@ -1,4 +1,4 @@
-# Execution flow
+## Execution flow
 * Initialize solutions and timing variables.
 * Set the initial best value to infinity.
 * Execute the GRASP loop for the specified number of iterations.
@@ -7,7 +7,7 @@
 * Record and display the execution time, the best solution, and its corresponding route.
 This MetGrasp class provides a modular and extensible implementation of the GRASP algorithm, allowing for easy adaptation to different combinatorial optimization problems by adjusting the graph representation and problem-specific functions.
 
-# Format of the input file
+## Format of the input file
 You must provide the program an input file when executing it.
 
 This input file must be a .txt with the following format:
@@ -16,7 +16,7 @@ This input file must be a .txt with the following format:
 
 The program will read the input file and operate with its data.
 
-# Execution example
+## Execution example
 The following image illustrates an example of the execution of the program.
 
 ![b1a6edb9-ccce-4fbe-86c8-a1c2e020c201](https://github.com/rrrguez/LDH-PrFinal/assets/72274516/60c6dbbc-7f90-4339-a0f1-0c9d4258b01f)
